@@ -1,8 +1,9 @@
 # Pintor Residencial
-## Pintor para residencias
 
 Tudo sobre um bom [pintor residencial](http://www.qualyartpinturas.com.br/2015/11/pintor-residencial.html) que inicia os serviços e termina deixando os seus clientes satisfeitos, na grande maioria das vezes podemos notar a dificuldade das pessoas entenderem que precisamos ver resultados reais não diversos sites de pintura que promete fazer tudo e mais um pouco e na realidade não realizam nada, quando contrata um [pintor residencial](http://www.qualyartpinturas.com.br/2015/11/pintor-residencial.html) esse precisa ter artimanhas para dominar um trabalho e passar o verdadeiro resultado que esperamos
 
 Na contratação de um [pintor residencial](http://www.qualyartpinturas.com.br/2015/11/pintor-residencial.html) precisa analisar se o mesmo tem um certo conhecimento naquilo em que esta realizando para poder entregar um resultado que todos esperamos de uma bom serviços de pintura, vale lembrar que não adianta contratar mão de obra barata e pensar que usando tintas não conhecidas ou de qualidade vai auxiliar nessa etapa que na realidade não vai, as vezes o barato sempre vai sair mais caro em relação a mão de obra e material.
 
 Um bom [pintor residencial](http://www.qualyartpinturas.com.br/2015/11/pintor-residencial.html) sempre ira trabalhar com linhas e produtos de qualidade passando a maior seguridade para os seus clientes, quando temos um nome no mercado da pintura não ariscamos por modo algum e  é por isso que um bom pintor profissional precisa atuar com responsabilidade e seriedade.
+
+Quando o assunto é acabamento um bom pintor não tem problema porque esta atuando a muitos anos e sabem bem as técnicas que necessita ser usado para entregar um bom trabalho para os seus clientes, quando tratamos os nossos serviços com zelo podemos sempre ir mais além daquilo que espera sem duvida quando atuamos desta maneira podemos sempre levar o que temos de melhor em relação aos acabamentos para obras em geral.
